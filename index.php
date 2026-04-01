@@ -2,7 +2,7 @@
 ini_set('display_errors', 1);
 ini_set('display_startup_errors', 1);
 error_reporting(E_ALL);
-require_once __DIR__ . '/includes/header.php'; ?>
+require_once __DIR__ . '/header.php'; ?>
 <div class="hero card-soft mb-4">
   <div class="row align-items-center g-4">
     <div class="col-lg-7">
@@ -59,4 +59,4 @@ require_once __DIR__ . '/includes/header.php'; ?>
     </div>
   </div>
 </div>
-<?php require_once __DIR__ . '/includes/footer.php'; ?>
+<?php require_once __DIR__ . '/footer.php'; ?>
